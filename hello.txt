@@ -2,4 +2,6 @@ Hello Git!
 My name is Malika Nomozova.
 This is my first Git project.
 This is my second Git assignment update.
+Updated by Malika 
+Great process
 
